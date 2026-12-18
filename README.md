@@ -37,8 +37,6 @@ Observed fix:
 - Connection: Mobile data (APN proxy cleared)
 - Network state: fully active
 
-Note: This is a device-specific observation, not a guaranteed fix for every carrier or device.
-
 Note: This is a device-specific observation, not a guaranteed fix for every carrier or device. Check with your carrier before changing required APN settings.
 
 ## Credits
