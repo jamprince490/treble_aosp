@@ -35,7 +35,7 @@ Observed fix:
 - Device: TECNO Spark 20 (KJ5)
 - ROM: Android 16 AOSP GSI
 - Connection: Mobile data (APN proxy cleared)
--Network state: fully active
+- Network state: fully active
 
 Note: This is a device-specific observation, not a guaranteed fix for every carrier or device.
 
