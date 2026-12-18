@@ -16,6 +16,10 @@ To get started with building AOSP GSI, you'll need to get familiar with [Git and
     ```
 
 ## Issues
+
+[Open issue](https://github.com/ponces/treble_aosp/issues/new/choose)
+
+## Troubleshooting 
 Mobile data not working? Check your APN proxy settings
 
 If mobile data or internet access isn't working after installing the Android 16 GSI, check your Access Point Name (APN) configuration.
@@ -28,7 +32,6 @@ Observed fix:
 - Full internet access was restored afterward.
 
 Note: This is a device-specific observation, not a guaranteed fix for every carrier or device. Check with your carrier before changing required APN settings.
-[Open issue](https://github.com/ponces/treble_aosp/issues/new/choose)
 
 ## Credits
 These people have helped this project in some way or another, so they should be the ones who receive all the credit:
