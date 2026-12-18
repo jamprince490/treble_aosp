@@ -31,6 +31,13 @@ Observed fix:
 - On my device, I cleared the proxy settings and saved the APN.
 - Full internet access was restored afterward.
 
+- TEST ENVIRONMENT:
+- Device: TECNO Spark 20 (KJ5)
+- ROM: Android 16 AOSP GSI (Gapps)
+- Connection: Mobile data (APN proxy cleared)
+
+Note: This is a device-specific observation, not a guaranteed fix for every carrier or device.
+
 Note: This is a device-specific observation, not a guaranteed fix for every carrier or device. Check with your carrier before changing required APN settings.
 
 ## Credits
